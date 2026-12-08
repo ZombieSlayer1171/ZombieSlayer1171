@@ -1,4 +1,4 @@
-I'm Anthony (common gamertag ZombieSlayer)
+I'm Anthony
 
 Former "helper" for the Rise of Nations mod for the RTS game Hearts of Iron IV, current programming enthusiast and "tinkerer". I have fluency in HTML, CSS, and BBCode languages, and fundamental skills within the Godot 4 game engine.
 
